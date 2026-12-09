@@ -7,11 +7,11 @@ require (
 	github.com/miekg/dns v1.1.72
 	github.com/nrdcg/goinwx v0.12.0
 	github.com/pquerna/otp v1.5.0
-	k8s.io/api v0.34.13
-	k8s.io/apiextensions-apiserver v0.34.13
-	k8s.io/apimachinery v0.34.13
-	k8s.io/client-go v0.34.13
-	k8s.io/klog/v2 v2.130.1
+	k8s.io/api v0.37.4
+	k8s.io/apiextensions-apiserver v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
+	k8s.io/klog/v2 v2.140.0
 	sigs.k8s.io/controller-runtime v0.22.4
 )
 
